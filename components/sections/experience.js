@@ -6,10 +6,16 @@ const Experience = () => (
   <MonoCard label="experience" id="experience">
     <Stack spacing={0}>
       <TimelineEntry
-        years="2020 → now"
-        role="Senior Full Stack Engineer"
+        years="2026 → now"
+        role="Software Engineer"
+        company="Wayflyer"
+        sub="Aug 2026 – Present · Athens · Remote"
+      />
+      <TimelineEntry
+        years="2020 – 26"
+        role="Full Stack Engineer"
         company="Pitcher AG"
-        sub="Zurich · Remote · Frontend → Backend → Senior Full Stack"
+        sub="Athens · Remote · Frontend (Oct 2020 – May 2022) → Backend (May 2022 – Oct 2024) → Full Stack (Oct 2024 – Jul 2026)"
       />
       <TimelineEntry
         years="2020"
