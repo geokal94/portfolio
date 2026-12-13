@@ -55,7 +55,7 @@ const Hero = () => (
           type: 'render',
           node: (
             <Box color="muted" fontSize={{ base: 'xs', md: 'sm' }}>
-              Full Stack · Athens, Greece
+              Software Engineer · Athens, Greece
             </Box>
           )
         },
@@ -67,7 +67,7 @@ const Hero = () => (
               <Box as="span" color="accent">
                 status:
               </Box>{' '}
-              open to interesting problems
+              currently solving problems at Wayflyer
             </Box>
           )
         }
