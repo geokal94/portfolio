@@ -46,6 +46,13 @@ const COMMANDS = [
       document.getElementById('projects')?.scrollIntoView({ behavior: 'smooth' })
   },
   {
+    id: 'jump-stack',
+    label: 'jump to stack',
+    hint: '↓',
+    run: () =>
+      document.getElementById('stack')?.scrollIntoView({ behavior: 'smooth' })
+  },
+  {
     id: 'jump-experience',
     label: 'jump to experience',
     hint: '↓',

@@ -2,6 +2,7 @@ import { Stack, Box } from '@chakra-ui/react'
 import Layout from '../components/layouts/article'
 import Hero from '../components/sections/hero'
 import About from '../components/sections/about'
+import TechnicalStack from '../components/sections/technical-stack'
 // import Principles from '../components/sections/principles'
 import Projects from '../components/sections/projects'
 import Experience from '../components/sections/experience'
@@ -18,6 +19,9 @@ const Home = () => (
       <Hero />
       <SectionReveal>
         <About />
+      </SectionReveal>
+      <SectionReveal>
+        <TechnicalStack />
       </SectionReveal>
       {/* <SectionReveal>
         <Principles />
