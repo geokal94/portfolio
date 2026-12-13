@@ -1,6 +1,6 @@
 # giorgoskallis.dev
 
-Personal site of Giorgos Kallis — Senior Full-Stack Engineer.
+Personal site of Giorgos Kallis — Software Engineer.
 
 ## Stack
 
